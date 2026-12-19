@@ -5,7 +5,7 @@
 - version: 1.0.0
 - issue: #1
 - run_id: 01a28e6d-9556-773b-ad26-5368c06fb69b
-- commit_sha: PENDING_COMMIT_SHA
+- commit_sha: 213d4206cbd0307b565f6276530ba2f45d697da8
 - requirements:
   - policy-allergens-1: Tell us your allergens in your account; we never pack a meal containing one of them.
   - policy-changes-1: You can skip, pause or change your box up to 48 hours before your delivery day.
